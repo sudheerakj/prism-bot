@@ -1,0 +1,8 @@
+# Core deps — used in every environment, including Vercel (kept lean for the function size limit)
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+python-multipart==0.0.9
+requests==2.32.3
+python-dotenv==1.0.1
+supabase==2.9.1

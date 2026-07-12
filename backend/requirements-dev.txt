@@ -1,0 +1,8 @@
+# Extra deps for LOCAL DEV ONLY, not installed on Vercel (keeps the serverless function under
+# the size limit). These power the offline TF-IDF/KMeans clustering fallback used when
+# ANTHROPIC_API_KEY isn't set and a call has no pre-labeled intents. If you always run with the
+# LLM enabled, you may never need these installed at all.
+-r requirements.txt
+scikit-learn==1.5.2
+numpy==1.26.4
+watchfiles==0.24.0
