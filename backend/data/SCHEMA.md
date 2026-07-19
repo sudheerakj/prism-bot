@@ -9,6 +9,41 @@
 
 Nothing is embedded in the app itself either way.
 
+## Quality scores (optional, from your QM system)
+
+If a call already has a quality evaluation from an external QM system (Verint, NICE, etc.), attach
+it as an optional `quality` block — this is treated as **input data**, not something Prism Bot
+computes itself:
+
+```json
+"quality": {
+  "overall_score": 87.5,
+  "pass_fail": "pass",
+  "auto_fail": false,
+  "auto_fail_reason": null,
+  "categories": {
+    "compliance": { "score": 95.0, "weight": 0.3 },
+    "resolution": { "score": 85.0, "weight": 0.4 },
+    "soft_skills": { "score": 82.0, "weight": 0.3 }
+  },
+  "flags": [],
+  "evaluation_type": "auto",
+  "evaluator": "QM-AutoEval-3",
+  "evaluated_at": "2026-05-03"
+}
+```
+
+Notes:
+- Omit the whole `quality` block for calls that weren't evaluated — real QM systems don't score
+  every call, and the Quality tab's rollups only average over calls that actually have one.
+- `pass_fail` follows your QM system's own threshold; `auto_fail` is a separate hard-fail flag
+  for a critical miss (e.g. skipped ID verification) that should surface regardless of the
+  overall score — set `auto_fail_reason` when true.
+- `categories` keys are free-form (use whatever your QM system's rubric calls them); the Quality
+  tab reports on whatever keys are actually present rather than expecting fixed ones.
+- `flags` is an optional list of specific issue codes (e.g. `"missed_disclosure"`) surfaced
+  verbatim on the Coaching Triggers tab alongside the category/pass-fail reasons.
+
 ## Required files
 
 ### `customers.json`

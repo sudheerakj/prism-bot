@@ -1,3 +1,14 @@
 [
-  { "id": "acme", "name": "Acme Corp" }
+  {
+    "id": "acme",
+    "name": "Acme Corp"
+  },
+  {
+    "id": "globex",
+    "name": "Globex Inc"
+  },
+  {
+    "id": "meridian",
+    "name": "Meridian Bank"
+  }
 ]

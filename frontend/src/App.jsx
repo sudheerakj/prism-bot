@@ -3,6 +3,8 @@ import SetupScreen from './components/SetupScreen.jsx'
 import IntentDiscovery from './components/IntentDiscovery.jsx'
 import RelatedIntents from './components/RelatedIntents.jsx'
 import Faqs from './components/Faqs.jsx'
+import QualityTab from './components/QualityTab.jsx'
+import CoachingTriggers from './components/CoachingTriggers.jsx'
 import SoonPanel from './components/SoonPanel.jsx'
 import TranscriptDrawer from './components/TranscriptDrawer.jsx'
 import { Toast } from './components/Modals.jsx'
@@ -11,9 +13,9 @@ const TABS = [
   { id: 'discovery', label: 'Intent discovery' },
   { id: 'related', label: 'Related intents' },
   { id: 'faqs', label: 'FAQs' },
+  { id: 'quality', label: 'Quality' },
+  { id: 'coaching', label: 'Coaching triggers' },
   { id: 'transactions', label: 'Transactions', soon: true },
-  { id: 'coaching', label: 'Coaching triggers', soon: true },
-  { id: 'quality', label: 'Quality', soon: true },
 ]
 
 const SOON_COPY = {
@@ -21,16 +23,6 @@ const SOON_COPY = {
     icon: '📊',
     title: 'Transactions',
     description: 'Per-call transaction outcomes (resolved, escalated, transferred, abandoned) rolled up alongside intent volume — planned for a future release.',
-  },
-  coaching: {
-    icon: '🎯',
-    title: 'Coaching triggers',
-    description: 'Automatic flags on calls that show coachable moments (missed policy step, tone, handle time outliers), surfaced back to team leads — planned for a future release.',
-  },
-  quality: {
-    icon: '✅',
-    title: 'Quality',
-    description: 'QA scoring rolled up by intent, so teams can see where quality issues cluster — planned for a future release.',
   },
 }
 
@@ -102,6 +94,8 @@ export default function App() {
             showToast={showToast}
           />
         )}
+        {tab === 'quality' && <QualityTab runId={run.run_id} />}
+        {tab === 'coaching' && <CoachingTriggers runId={run.run_id} onViewCall={setViewingCallId} />}
         {tab in SOON_COPY && <SoonPanel {...SOON_COPY[tab]} />}
       </div>
 

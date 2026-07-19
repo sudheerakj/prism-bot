@@ -161,21 +161,31 @@ def gen_call(call_id, date, time, customer_id, labeled=True):
 
 
 def main():
-    calls = []
-    months = ["2026-01", "2026-02", "2026-03", "2026-04"]
-    n = 0
-    for month in months:
-        for _ in range(20):
-            n += 1
-            day = random.randint(1, 27)
-            date = f"{month}-{day:02d}"
+    import datetime
+    today = datetime.date.today()
+    start = today - datetime.timedelta(days=90)
+
+    def random_date_in_range():
+        span = (today - start).days
+        d = start + datetime.timedelta(days=random.randint(0, span))
+        return d.isoformat()
+
+    for customer_id, filename, n_calls in [
+        ("acme", "calls_acme_sample.json", 60),
+        ("globex", "calls_globex_sample.json", 40),
+    ]:
+        calls = []
+        for i in range(1, n_calls + 1):
+            call_id = f"{customer_id.upper()[:3]}-{10000+i}"
+            date = random_date_in_range()
             time = f"{random.randint(8,17):02d}:{random.randint(0,59):02d}"
             labeled = random.random() < 0.85  # 15% unlabeled to exercise the clustering fallback
-            calls.append(gen_call(f"C-{10000+n}", date, time, "acme", labeled=labeled))
-
-    with open("calls_acme_sample.json", "w") as f:
-        json.dump(calls, f, indent=2)
-    print(f"wrote {len(calls)} calls")
+            calls.append(gen_call(call_id, date, time, customer_id, labeled=labeled))
+        calls.sort(key=lambda c: c["date"])
+        with open(filename, "w") as f:
+            json.dump(calls, f, indent=2)
+        print(f"wrote {len(calls)} calls to {filename} "
+              f"(date range {start.isoformat()} to {today.isoformat()})")
 
 
 if __name__ == "__main__":

@@ -15,7 +15,8 @@ backend/   FastAPI. Reads JSON call data from a data folder or Supabase Storage,
            run/FAQ state in-memory (local dev) or Supabase Postgres (deployed) — see "Deploying"
            below for when you need which.
 frontend/  React (Vite). Setup screen -> Workspace (tabs: Intent Discovery, Related Intents,
-           FAQs, + 3 "soon" placeholder tabs) -> transcript drawer, modals, toasts.
+           FAQs, Quality, Coaching Triggers, + 1 "soon" placeholder tab) -> transcript drawer,
+           modals, toasts.
 ```
 
 ## Run it
@@ -41,17 +42,26 @@ Open http://localhost:5173.
 
 ## Feeding it your own data
 
-Drop files into `backend/data/` (or wherever `PRISM_DATA_DIR` points):
+Drop files into `backend/data/` (or wherever `PRISM_DATA_DIR` points, or your Supabase Storage
+bucket if deployed — see "Deploying" below):
 - `customers.json` — the customer/tenant picker
 - one or more `calls*.json` — your call transcripts + metadata
 
-Full field-by-field schema, PII-masking behavior, and the two intent-labeling modes
-(pre-labeled vs. auto-clustered fallback) are documented in **`backend/data/SCHEMA.md`** —
-read that before generating your files. A working example set (`calls_acme_sample.json`,
-80 synthetic calls across 4 months, mixing labeled and unlabeled calls, multi-topic calls,
-and hold/filler turns per the transcript-realism guidelines) is included so the app runs
-out of the box. `backend/data/gen_sample.py` shows how it was generated, if useful as a
-reference for shaping your own generator.
+Full field-by-field schema, PII-masking behavior, the two intent-labeling modes (pre-labeled vs.
+auto-clustered/LLM fallback), and the optional `quality` field (for QM-system scores, which power
+the Quality and Coaching Triggers tabs) are documented in **`backend/data/SCHEMA.md`** — read
+that before generating your own files. Two working example sets are included so the app runs out
+of the box:
+- `calls_acme_sample.json` / `calls_globex_sample.json` — generic SaaS support, no quality data.
+- `calls_meridian_bank.json` — a banking customer (retail + credit cards: disputes, wires,
+  overdrafts, fraud, card management), 400 calls, ~64% carrying a simulated QM `quality` block
+  (compliance/resolution/soft-skills categories, pass/fail, auto-fails, coaching flags) so Quality
+  and Coaching Triggers have real data to show.
+
+Both `backend/data/gen_sample.py` and `backend/data/gen_banking_sample.py` show how these were
+generated, if useful as a reference for shaping your own generator — dates in both are computed
+relative to today (always the last 90 days), not hardcoded, so they stay usable whenever you run
+them.
 
 There's no file watcher wired up yet (the spec asked for "point to JSON files," which this
 does — see `PRISM_DATA_DIR`); each **Run analysis** click re-reads the folder fresh, so new/edited

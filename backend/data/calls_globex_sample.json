@@ -1,0 +1,2436 @@
+[
+  {
+    "call_id": "GLO-10007",
+    "customer_id": "globex",
+    "date": "2026-04-14",
+    "time": "14:54",
+    "duration_seconds": 466,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Tom Baker, DOB 01/05/1976."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 9603699639."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I need to update my email address on the account."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Sure, what would you like it changed to, and I'll send a verification link."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "account.update_contact_info"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10009",
+    "customer_id": "globex",
+    "date": "2026-04-17",
+    "time": "12:34",
+    "duration_seconds": 507,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Jane Doe, DOB 10/15/1994."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 3780585673."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I need to update my email address on the account."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Sure, what would you like it changed to, and I'll send a verification link."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "account.update_contact_info"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10019",
+    "customer_id": "globex",
+    "date": "2026-04-17",
+    "time": "13:01",
+    "duration_seconds": 490,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Tom Baker, DOB 10/17/1962."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 1696710699."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "My order was supposed to arrive last week and it's still not here."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull up the tracking, one moment... it looks stuck at the regional facility, I'll file a trace."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "shipping.delayed_order"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10026",
+    "customer_id": "globex",
+    "date": "2026-04-18",
+    "time": "15:23",
+    "duration_seconds": 416,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Lena Fischer, DOB 02/05/1980."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 9054890103."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "My data isn't syncing across my devices."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Give me a moment while I check the sync service status for your account."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10039",
+    "customer_id": "globex",
+    "date": "2026-04-19",
+    "time": "13:21",
+    "duration_seconds": 569,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Lena Fischer, DOB 10/26/1980."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 6805825360."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "My data isn't syncing across my devices."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Give me a moment while I check the sync service status for your account."
+      },
+      {
+        "speaker": "Customer",
+        "text": "Actually, one more question \u2014 it says my account is locked after too many attempts."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I can unlock it now, then send you a password reset link."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "technical.sync_issue"
+      },
+      {
+        "path": "account.password_reset"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10033",
+    "customer_id": "globex",
+    "date": "2026-04-20",
+    "time": "12:09",
+    "duration_seconds": 490,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Lena Fischer, DOB 09/11/1992."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 2708425606."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "How do I update my card on file?"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "You can do that in Settings > Billing, or I can walk you through it now."
+      },
+      {
+        "speaker": "Customer",
+        "text": "While I have you, one more thing \u2014 i can't log in, I think I forgot my password."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I'll send a reset link to your email on file, it expires in 30 minutes."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10021",
+    "customer_id": "globex",
+    "date": "2026-04-23",
+    "time": "12:40",
+    "duration_seconds": 444,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Sam Cho, DOB 05/02/1962."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 0009164492."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I'm thinking about canceling, it feels expensive lately."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I can offer you 20% off for the next 3 months if that helps you stay."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "cancellation.retention_offer"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10024",
+    "customer_id": "globex",
+    "date": "2026-04-23",
+    "time": "16:35",
+    "duration_seconds": 366,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Lena Fischer, DOB 12/08/1979."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 9067349067."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I want to cancel my subscription."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I'm sorry to hear that, can I ask what's driving the cancellation before I process it?"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "cancellation.cancel_subscription"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10016",
+    "customer_id": "globex",
+    "date": "2026-04-25",
+    "time": "13:21",
+    "duration_seconds": 402,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Priya Nair, DOB 07/11/1987."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 4804457658."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "My order was supposed to arrive last week and it's still not here."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull up the tracking, one moment... it looks stuck at the regional facility, I'll file a trace."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "shipping.delayed_order"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10020",
+    "customer_id": "globex",
+    "date": "2026-04-26",
+    "time": "09:41",
+    "duration_seconds": 387,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Tom Baker, DOB 01/01/1967."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 1312704937."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I can't log in, I think I forgot my password."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I'll send a reset link to your email on file, it expires in 30 minutes."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "account.password_reset"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10038",
+    "customer_id": "globex",
+    "date": "2026-04-28",
+    "time": "15:31",
+    "duration_seconds": 451,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Jane Doe, DOB 02/13/1968."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 8933297620."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "The app keeps crashing every time I open it."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me have you try clearing the cache first, and if that doesn't work I'll escalate it."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "technical.app_crash"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10005",
+    "customer_id": "globex",
+    "date": "2026-04-29",
+    "time": "16:38",
+    "duration_seconds": 479,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Priya Nair, DOB 10/11/1993."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 2785277493."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "My order was supposed to arrive last week and it's still not here."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull up the tracking, one moment... it looks stuck at the regional facility, I'll file a trace."
+      },
+      {
+        "speaker": "Customer",
+        "text": "Actually, one more question \u2014 it says my account is locked after too many attempts."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I can unlock it now, then send you a password reset link."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "shipping.delayed_order"
+      },
+      {
+        "path": "account.password_reset"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10011",
+    "customer_id": "globex",
+    "date": "2026-05-11",
+    "time": "10:22",
+    "duration_seconds": 432,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Priya Nair, DOB 09/21/1968."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 7534646270."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I'm thinking about canceling, it feels expensive lately."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I can offer you 20% off for the next 3 months if that helps you stay."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "cancellation.retention_offer"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10025",
+    "customer_id": "globex",
+    "date": "2026-05-12",
+    "time": "14:37",
+    "duration_seconds": 413,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Tom Baker, DOB 09/19/1972."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 3331245995."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "My data isn't syncing across my devices."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Give me a moment while I check the sync service status for your account."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "technical.sync_issue"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10031",
+    "customer_id": "globex",
+    "date": "2026-05-12",
+    "time": "15:07",
+    "duration_seconds": 467,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Mark Ellis, DOB 12/02/1971."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 7827246632."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I need to update my email address on the account."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Sure, what would you like it changed to, and I'll send a verification link."
+      },
+      {
+        "speaker": "Customer",
+        "text": "While I have you, one more thing \u2014 my data isn't syncing across my devices."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Give me a moment while I check the sync service status for your account."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "account.update_contact_info"
+      },
+      {
+        "path": "technical.sync_issue"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10030",
+    "customer_id": "globex",
+    "date": "2026-05-13",
+    "time": "10:58",
+    "duration_seconds": 432,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Sam Cho, DOB 04/26/1962."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 2319527160."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "How do I update my card on file?"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "You can do that in Settings > Billing, or I can walk you through it now."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "billing.update_payment_method"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10006",
+    "customer_id": "globex",
+    "date": "2026-05-14",
+    "time": "13:38",
+    "duration_seconds": 448,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Priya Nair, DOB 04/09/1966."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 2136224464."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I can't log in, I think I forgot my password."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I'll send a reset link to your email on file, it expires in 30 minutes."
+      },
+      {
+        "speaker": "Customer",
+        "text": "While I have you, one more thing \u2014 my card expired and I think my payment failed."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let's update it now, can you read me the new card number when ready."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "account.password_reset"
+      },
+      {
+        "path": "billing.update_payment_method"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10027",
+    "customer_id": "globex",
+    "date": "2026-05-18",
+    "time": "14:06",
+    "duration_seconds": 380,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Priya Nair, DOB 01/11/1972."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 2610008577."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "My order was supposed to arrive last week and it's still not here."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull up the tracking, one moment... it looks stuck at the regional facility, I'll file a trace."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10003",
+    "customer_id": "globex",
+    "date": "2026-05-19",
+    "time": "10:27",
+    "duration_seconds": 460,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Lena Fischer, DOB 01/01/1982."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 7172795849."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I need to update my email address on the account."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Sure, what would you like it changed to, and I'll send a verification link."
+      },
+      {
+        "speaker": "Customer",
+        "text": "Actually, one more question \u2014 i can't log in, I think I forgot my password."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I'll send a reset link to your email on file, it expires in 30 minutes."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "account.update_contact_info"
+      },
+      {
+        "path": "account.password_reset"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10035",
+    "customer_id": "globex",
+    "date": "2026-05-19",
+    "time": "15:05",
+    "duration_seconds": 380,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Lena Fischer, DOB 11/09/1975."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 2950259905."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I want to cancel my subscription."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I'm sorry to hear that, can I ask what's driving the cancellation before I process it?"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "cancellation.cancel_subscription"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10037",
+    "customer_id": "globex",
+    "date": "2026-05-22",
+    "time": "12:35",
+    "duration_seconds": 419,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Jane Doe, DOB 12/24/1972."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 4099783715."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I was charged twice for my subscription this month."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I see the duplicate charge, I'll refund the extra one now, 3 to 5 business days."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "billing.duplicate_charge"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10032",
+    "customer_id": "globex",
+    "date": "2026-05-23",
+    "time": "15:57",
+    "duration_seconds": 391,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Sam Cho, DOB 11/07/1995."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 7414356433."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I can't log in, I think I forgot my password."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I'll send a reset link to your email on file, it expires in 30 minutes."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "account.password_reset"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10010",
+    "customer_id": "globex",
+    "date": "2026-05-28",
+    "time": "08:16",
+    "duration_seconds": 583,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Jane Doe, DOB 02/14/1986."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 5941346836."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I want to cancel my subscription."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I'm sorry to hear that, can I ask what's driving the cancellation before I process it?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Oh, also, before you go \u2014 i can't log in, I think I forgot my password."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I'll send a reset link to your email on file, it expires in 30 minutes."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "cancellation.cancel_subscription"
+      },
+      {
+        "path": "account.password_reset"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10036",
+    "customer_id": "globex",
+    "date": "2026-05-28",
+    "time": "11:52",
+    "duration_seconds": 376,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Alicia Reyes, DOB 01/10/1966."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 7780882031."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "My data isn't syncing across my devices."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Give me a moment while I check the sync service status for your account."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "technical.sync_issue"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10002",
+    "customer_id": "globex",
+    "date": "2026-05-30",
+    "time": "13:49",
+    "duration_seconds": 497,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Lena Fischer, DOB 05/20/1961."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 6068157089."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I received the wrong item in my order."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I apologize for that, I'll send the correct item overnight and you can keep or return the other."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10015",
+    "customer_id": "globex",
+    "date": "2026-05-30",
+    "time": "14:26",
+    "duration_seconds": 436,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Sam Cho, DOB 06/21/1961."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 0905187720."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I was charged twice for my subscription this month."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I see the duplicate charge, I'll refund the extra one now, 3 to 5 business days."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10008",
+    "customer_id": "globex",
+    "date": "2026-06-07",
+    "time": "13:16",
+    "duration_seconds": 377,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Mark Ellis, DOB 07/23/1970."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 4677096825."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "How do I update my card on file?"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "You can do that in Settings > Billing, or I can walk you through it now."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "billing.update_payment_method"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10012",
+    "customer_id": "globex",
+    "date": "2026-06-13",
+    "time": "15:27",
+    "duration_seconds": 414,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Priya Nair, DOB 03/10/1984."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 0195285900."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Can you send me an invoice for last month?"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Sure, I'll email that to the address on file within the hour."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "billing.invoice_request"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10004",
+    "customer_id": "globex",
+    "date": "2026-06-14",
+    "time": "16:50",
+    "duration_seconds": 467,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Jane Doe, DOB 07/13/1965."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 6053446882."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "My data isn't syncing across my devices."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Give me a moment while I check the sync service status for your account."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "technical.sync_issue"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10029",
+    "customer_id": "globex",
+    "date": "2026-06-17",
+    "time": "15:03",
+    "duration_seconds": 462,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Mark Ellis, DOB 11/24/1979."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 9971755461."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "The app keeps crashing every time I open it."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me have you try clearing the cache first, and if that doesn't work I'll escalate it."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "technical.app_crash"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10001",
+    "customer_id": "globex",
+    "date": "2026-06-20",
+    "time": "09:56",
+    "duration_seconds": 452,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Mark Ellis, DOB 04/07/1967."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 0014712134."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I want to cancel my subscription."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I'm sorry to hear that, can I ask what's driving the cancellation before I process it?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Actually, one more question \u2014 the app keeps crashing every time I open it."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me have you try clearing the cache first, and if that doesn't work I'll escalate it."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10018",
+    "customer_id": "globex",
+    "date": "2026-06-21",
+    "time": "17:24",
+    "duration_seconds": 457,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Mark Ellis, DOB 01/22/1989."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 2120610524."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "My order was supposed to arrive last week and it's still not here."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull up the tracking, one moment... it looks stuck at the regional facility, I'll file a trace."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "shipping.delayed_order"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10022",
+    "customer_id": "globex",
+    "date": "2026-06-25",
+    "time": "15:30",
+    "duration_seconds": 388,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Priya Nair, DOB 11/06/1986."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 7674954409."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It says my account is locked after too many attempts."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I can unlock it now, then send you a password reset link."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "account.password_reset"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10023",
+    "customer_id": "globex",
+    "date": "2026-06-28",
+    "time": "12:37",
+    "duration_seconds": 576,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Tom Baker, DOB 11/13/1998."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 3740544629."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I need to update my email address on the account."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Sure, what would you like it changed to, and I'll send a verification link."
+      },
+      {
+        "speaker": "Customer",
+        "text": "Actually, one more question \u2014 it says my account is locked after too many attempts."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I can unlock it now, then send you a password reset link."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "account.update_contact_info"
+      },
+      {
+        "path": "account.password_reset"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10034",
+    "customer_id": "globex",
+    "date": "2026-06-28",
+    "time": "09:53",
+    "duration_seconds": 435,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Lena Fischer, DOB 05/06/1973."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 2939430186."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I received the wrong item in my order."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I apologize for that, I'll send the correct item overnight and you can keep or return the other."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "shipping.wrong_item"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10013",
+    "customer_id": "globex",
+    "date": "2026-06-29",
+    "time": "09:37",
+    "duration_seconds": 462,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Lena Fischer, DOB 08/12/1969."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 3682991843."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It says my account is locked after too many attempts."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I can unlock it now, then send you a password reset link."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "account.password_reset"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10017",
+    "customer_id": "globex",
+    "date": "2026-07-05",
+    "time": "15:50",
+    "duration_seconds": 478,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Sam Cho, DOB 05/05/1997."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 1068689064."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I need to update my email address on the account."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Sure, what would you like it changed to, and I'll send a verification link."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "account.update_contact_info"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10014",
+    "customer_id": "globex",
+    "date": "2026-07-07",
+    "time": "09:35",
+    "duration_seconds": 559,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Lena Fischer, DOB 03/16/1991."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 8077273728."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I want to cancel my subscription."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I'm sorry to hear that, can I ask what's driving the cancellation before I process it?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Oh, also, before you go \u2014 my data isn't syncing across my devices."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Give me a moment while I check the sync service status for your account."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "cancellation.cancel_subscription"
+      },
+      {
+        "path": "technical.sync_issue"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10040",
+    "customer_id": "globex",
+    "date": "2026-07-07",
+    "time": "08:14",
+    "duration_seconds": 410,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Sam Cho, DOB 01/26/1962."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 0949480914."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I'm thinking about canceling, it feels expensive lately."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I can offer you 20% off for the next 3 months if that helps you stay."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Anything else today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Nope, that covers it, thanks!"
+      },
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling, take care."
+      }
+    ],
+    "intents": [
+      {
+        "path": "cancellation.retention_offer"
+      }
+    ]
+  },
+  {
+    "call_id": "GLO-10028",
+    "customer_id": "globex",
+    "date": "2026-07-12",
+    "time": "09:16",
+    "duration_seconds": 416,
+    "turns": [
+      {
+        "speaker": "Agent",
+        "text": "Thanks for calling Acme support, can I get your name and date of birth to verify your account?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "Sure, it's Sam Cho, DOB 09/13/1971."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, and can you confirm the account number ending in the card you use?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "It's 7253320450."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Perfect, you're verified. How can I help today?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "I can't log in, I think I forgot my password."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Let me pull that up, give me a moment."
+      },
+      {
+        "speaker": "Agent",
+        "text": "I'll send a reset link to your email on file, it expires in 30 minutes."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Is there anything else I can help with?"
+      },
+      {
+        "speaker": "Customer",
+        "text": "No, that's it, thank you."
+      },
+      {
+        "speaker": "Agent",
+        "text": "Great, have a good day, goodbye."
+      }
+    ],
+    "intents": [
+      {
+        "path": "account.password_reset"
+      }
+    ]
+  }
+]

@@ -41,6 +41,8 @@ export const api = {
   removeSource: (runId, faqId, snippetId) =>
     req(`/runs/${runId}/faqs/${faqId}/sources/${encodeURIComponent(snippetId)}`, { method: 'DELETE' }),
   exportFaqsCsv: (runId) => req(`/runs/${runId}/export/faqs.csv`),
+  getQualitySummary: (runId) => req(`/runs/${runId}/quality`),
+  getCoachingTriggers: (runId) => req(`/runs/${runId}/coaching-triggers`),
 }
 
 export function downloadCsv(filename, csvText) {

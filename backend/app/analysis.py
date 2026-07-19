@@ -200,3 +200,111 @@ def build_cooccurrence(call_intents: dict[str, list[str]]) -> dict[str, list[dic
     for k in related:
         related[k].sort(key=lambda r: -r["pct"])
     return related
+
+
+# ---------- Quality (from an external QM system, via the "quality" field on each call) ----------
+# This is INPUT data, not something Prism Bot computes — a real QM system (Verint, NICE, etc.)
+# scores calls and that score rides along on the call JSON. Everything below just rolls those
+# scores up by intent and flags calls worth a coaching look. See SCHEMA.md for the field shape.
+
+PASS_THRESHOLD = 80.0
+CATEGORY_FLAG_THRESHOLD = 65.0
+
+
+def _quality_calls(calls_by_id: dict, call_ids: list[str]) -> list[dict]:
+    """Calls in this set that actually have a quality block (real QM systems don't evaluate 100%)."""
+    out = []
+    for cid in call_ids:
+        c = calls_by_id.get(cid)
+        if c and c.get("quality"):
+            out.append(c)
+    return out
+
+
+def _avg(values: list[float]) -> float | None:
+    return round(sum(values) / len(values), 1) if values else None
+
+
+def _summarize_calls(evaluated: list[dict]) -> dict:
+    scores = [c["quality"]["overall_score"] for c in evaluated]
+    passes = [c for c in evaluated if c["quality"].get("pass_fail") == "pass"]
+    auto_fails = [c for c in evaluated if c["quality"].get("auto_fail")]
+
+    category_scores: dict[str, list[float]] = defaultdict(list)
+    for c in evaluated:
+        for cat, detail in (c["quality"].get("categories") or {}).items():
+            if "score" in detail:
+                category_scores[cat].append(detail["score"])
+
+    return {
+        "evaluated_count": len(evaluated),
+        "avg_score": _avg(scores),
+        "pass_rate": round(100 * len(passes) / len(evaluated), 1) if evaluated else None,
+        "auto_fail_count": len(auto_fails),
+        "category_avgs": {cat: _avg(vals) for cat, vals in category_scores.items()},
+    }
+
+
+def build_quality_summary(calls_by_id: dict, taxonomy: list[dict]) -> dict:
+    """Overall + per-top-level-intent quality rollup, worst-scoring intents first."""
+    all_evaluated = [c for c in calls_by_id.values() if c.get("quality")]
+    overall = _summarize_calls(all_evaluated)
+    overall["total_calls"] = len(calls_by_id)
+
+    by_intent = []
+    for intent in taxonomy:
+        evaluated = _quality_calls(calls_by_id, intent["call_ids"])
+        if not evaluated:
+            continue
+        summary = _summarize_calls(evaluated)
+        summary["id"] = intent["id"]
+        summary["name"] = intent["name"]
+        summary["total_calls"] = intent["calls"]
+        cat_avgs = summary["category_avgs"]
+        summary["worst_category"] = min(cat_avgs, key=cat_avgs.get) if cat_avgs else None
+        by_intent.append(summary)
+
+    by_intent.sort(key=lambda s: (s["avg_score"] is None, s["avg_score"] or 0))
+    return {"overall": overall, "by_intent": by_intent}
+
+
+def get_coaching_triggers(calls_by_id: dict, taxonomy: list[dict]) -> list[dict]:
+    """Calls worth a coaching look: auto-failed, below the pass threshold, or a weak category —
+    worst first. Reasons are derived straight from the QM data, not invented."""
+    intent_name_by_call: dict[str, str] = {}
+    for intent in taxonomy:
+        for cid in intent["call_ids"]:
+            intent_name_by_call.setdefault(cid, intent["name"])
+
+    triggers = []
+    for call_id, call in calls_by_id.items():
+        q = call.get("quality")
+        if not q:
+            continue
+        reasons = []
+        if q.get("auto_fail"):
+            reasons.append(q.get("auto_fail_reason") or "Auto-fail")
+        elif q.get("pass_fail") == "fail":
+            reasons.append(f"Below pass threshold ({q['overall_score']}%)")
+        for cat, detail in (q.get("categories") or {}).items():
+            score = detail.get("score")
+            if score is not None and score < CATEGORY_FLAG_THRESHOLD:
+                reasons.append(f"{humanize(cat)} score low ({score}%)")
+        for flag in q.get("flags", []):
+            reasons.append(humanize(flag))
+
+        if not reasons:
+            continue
+        triggers.append({
+            "call_id": call_id,
+            "date": call["date"],
+            "time": call["time"],
+            "intent_name": intent_name_by_call.get(call_id, "Unclassified"),
+            "overall_score": q["overall_score"],
+            "pass_fail": q.get("pass_fail"),
+            "evaluation_type": q.get("evaluation_type"),
+            "reasons": reasons,
+        })
+
+    triggers.sort(key=lambda t: t["overall_score"])
+    return triggers
